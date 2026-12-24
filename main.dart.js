@@ -106754,7 +106754,7 @@ case 10:s=n===-2?12:14
 break
 case 12:h=d.b
 s=15
-return A.l(A.DS(a,"Keep "+h,new A.atC(m,d),"Their answers to upcoming games are cleared and their spot goes to whoever is waiting. Past games stay. They can rejoin with the group code, so make a new one if you don\u2019t want that.","REMOVE "+h.toUpperCase()+"?","Remove "+h),$async$qS)
+return A.l(A.DS(a,"Keep "+h,new A.atC(m,d),"Their answers to upcoming games are cleared and their spot goes to whoever is waiting. Past games stay. The group code changes too, so invites you already sent stop working.","REMOVE "+h.toUpperCase()+"?","Remove "+h),$async$qS)
 case 15:s=13
 break
 case 14:h=b.c3($.yc(),t.pe)
